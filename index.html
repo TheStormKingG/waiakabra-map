@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Waiakabra village map</title>
+<meta name="description" content="A map and guide for visitors to Waiakabra, Guyana. See where you are, what is near you, and one good walk.">
+<meta name="theme-color" content="#EEEBE1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Waiakabra">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<canvas id="map" tabindex="0" role="img" aria-label="Map of Waiakabra. Drag to move, pinch to zoom. Every place is also in the list under All places."></canvas>
+<div id="pill" class="pill" role="status" aria-live="polite" hidden></div>
+<div class="tools" role="group" aria-label="Map controls">
+  <button id="in" class="tool" aria-label="Zoom in"></button>
+  <button id="out" class="tool" aria-label="Zoom out"></button>
+  <button id="me" class="tool me" aria-label="Show where I am"></button>
+</div>
+<p id="credit" class="credit"><a href="#/about">© OpenStreetMap, Overture Maps. Not a survey.</a></p>
+<section id="sheet" class="sheet" aria-label="Guide">
+  <button id="grip" class="grip" aria-expanded="true" aria-label="Make this panel smaller"><span></span></button>
+  <div id="body" class="body"></div>
+</section>
+<noscript><p class="nojs">This map needs JavaScript. Please switch it on in your browser.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>
